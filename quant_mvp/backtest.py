@@ -54,7 +54,7 @@ def run_backtest(
         if index > 0:
             returns.append(net_return)
         previous_position = position
-
+                
     periods = max(len(bars) - 1, 1)
     total_return = equity / initial_capital - 1
     annualized_return = (equity / initial_capital) ** (252 / periods) - 1
