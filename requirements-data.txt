@@ -1,0 +1,2 @@
+# Optional financial market data collection dependencies (requires Python >=3.11.5).
+akshare
